@@ -1,0 +1,17 @@
+{
+  "name": "mcp-power-bi",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node index.js",
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@microsoft/powerbi-modeling-mcp": "^0.5.0-beta.11"
+  }
+}
